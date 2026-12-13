@@ -18,7 +18,7 @@
   "devDependencies": {
     "@codemirror/state": "6.7.6",
     "@codemirror/view": "6.44.2",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "builtin-modules": "5.5.0",
     "esbuild": "0.28.2",
     "lefthook": "2.3.2",
