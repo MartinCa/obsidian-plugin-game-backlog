@@ -21,7 +21,7 @@
     "@types/node": "26.6.12",
     "builtin-modules": "5.5.0",
     "esbuild": "0.28.2",
-    "lefthook": "2.3.2",
+    "lefthook": "2.3.3",
     "obsidian": "latest",
     "prettier": "3.10.2",
     "tslib": "2.9.1",
