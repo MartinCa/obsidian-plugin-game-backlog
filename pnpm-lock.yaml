@@ -189,8 +189,8 @@ importers:
         specifier: 6.7.6
         version: 6.7.6
       '@codemirror/view':
-        specifier: 6.44.3
-        version: 6.44.3
+        specifier: 6.44.4
+        version: 6.44.4
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -205,7 +205,7 @@ importers:
         version: 2.3.3
       obsidian:
         specifier: latest
-        version: 1.16.0(@codemirror/state@6.7.6)(@codemirror/view@6.44.3)
+        version: 1.16.0(@codemirror/state@6.7.6)(@codemirror/view@6.44.4)
       prettier:
         specifier: 3.10.3
         version: 3.10.3
@@ -224,8 +224,8 @@ packages:
   '@codemirror/state@6.7.6':
     resolution: {integrity: sha512-kAz+AncRtKuIknedxT1bq4XwXv4UowhbkHU1myPrtVb/jZtImWuV5BXzv5vK6i3kYACsdiZiQKFQQ5Mq7elW8w==}
 
-  '@codemirror/view@6.44.3':
-    resolution: {integrity: sha512-mPhbIjcKO7ZM87ewSWnpQzatJgteDP9MQ8SFUtn0rluXiCPPot18Cu1PNlcrg+Ckt0+1uO2L0/2HqTC0eboi+g==}
+  '@codemirror/view@6.44.4':
+    resolution: {integrity: sha512-maYm2JmzsFS2M48pVUJrWpUFb3DSt8NrmQXOhkov0poun+2ZWfVMm+46DhBmafTW1vK52pxXD7CMBZfhNMr8lA==}
 
   '@esbuild/aix-ppc64@0.28.2':
     resolution: {integrity: sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ==}
@@ -1015,7 +1015,7 @@ snapshots:
     dependencies:
       '@marijn/find-cluster-break': 1.0.4
 
-  '@codemirror/view@6.44.3':
+  '@codemirror/view@6.44.4':
     dependencies:
       '@codemirror/state': 6.7.6
       crelt: 1.0.7
@@ -1418,10 +1418,10 @@ snapshots:
   napi-windows-process-start-time@0.1.0:
     optional: true
 
-  obsidian@1.16.0(@codemirror/state@6.7.6)(@codemirror/view@6.44.3):
+  obsidian@1.16.0(@codemirror/state@6.7.6)(@codemirror/view@6.44.4):
     dependencies:
       '@codemirror/state': 6.7.6
-      '@codemirror/view': 6.44.3
+      '@codemirror/view': 6.44.4
       '@types/codemirror': 5.60.8
       moment: 2.31.0
 
